@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invitación de Confirmación</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom right, #f5f5f5, #e0e4e9);
+      color: #444;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      animation: fadeInBody 2s ease-in;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      padding: 40px;
+      max-width: 500px;
+      text-align: center;
+      animation: slideIn 1.5s ease-out;
+    }
+
+    h1 {
+      font-size: 2em;
+      color: #5a3e85;
+      margin-bottom: 10px;
+    }
+
+    .icon {
+      font-size: 50px;
+      margin-bottom: 15px;
+      color: #d4af37;
+      animation: pulse 2s infinite;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.5;
+    }
+
+    .highlight {
+      color: #5a3e85;
+      font-weight: bold;
+    }
+
+    @keyframes slideIn {
+      from {
+        transform: translateY(-30px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeInBody {
+      from {
+        background-color: #fff;
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.1);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="icon">🕊️</div>
+    <h1>Mi Confirmación</h1>
+    <p>
+      Con mucha alegría te invito a celebrar mi <span class="highlight">Sacramento de Confirmación</span>.
+    </p>
+    <p>
+      📅 <strong>Domingo, 23 de Septiembre de 2025</strong><br>
+      ⛪ <strong>Santa María Guadalupe, Metepec</strong><br>
+      🕓 <strong>La recepción sera a las 4:00 PM en la calle Puerto de Manzanillo #807, San Jeronimo Chicahualco</strong>
+    </p>
+    <p>
+      Acompáñame en este día tan especial en mi camino de fe.
+    </p>
+   <p>No te olvides de mi regalo  🎁</p>
+  </div>
+
+</body>
+</html>
+
+
+
